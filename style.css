@@ -1,0 +1,67 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #20242a;
+}
+
+.hero {
+  min-height: 590px;
+  background: linear-gradient(90deg, rgba(0, 0, 0, .82), rgba(0, 0, 0, .18)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=90") center/cover no-repeat;
+}
+
+.hero h1 {
+  max-width: 720px;
+}
+
+.section-label {
+  color: #d99a00;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.car-card {
+  border: 0;
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, .12) !important;
+}
+
+.car-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.about-section {
+  background: #f5f6f7;
+}
+
+.feature-box {
+  padding: 30px 22px;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.feature-icon {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 576px) {
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
